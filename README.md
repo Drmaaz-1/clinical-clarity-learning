@@ -1,2 +1,8 @@
-# clinical-clarity-learning
-My first project for medical teaching and learning
+
+# Clinical Clarity Learning
+
+Created by Dr Maaz.
+
+Goal: Build useful learning tools for medical and nursing students.
+
+First project: Ten original MCQs with explanations.
